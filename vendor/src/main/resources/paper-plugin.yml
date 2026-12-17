@@ -1,0 +1,20 @@
+main: su.nightexpress.excellenteconomy.EconomyPlugin
+version: '${version}'
+name: ExcellentEconomy
+author: NightExpress
+desciption: A modern, lightweight economy plugin that lets you create unlimited custom currencies. 
+load: STARTUP
+api-version: 1.21
+dependencies:
+  server:
+    nightcore:
+      load: BEFORE
+      required: true
+    Vault:
+      required: false
+    PlaceholderAPI:
+      required: false
+    PlayerPoints:
+      required: false
+    DeluxeCoinflip:
+      required: false
